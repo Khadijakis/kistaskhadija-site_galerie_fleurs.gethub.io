@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - Fleuriste Élégance</title>
+    <link rel="stylesheet" href="fleurs.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- En-tête -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-rose"></i>
+                    <span>Fleuriste Élégance</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="gallery.html" class="active">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section Galerie -->
+    <section class="gallery-section">
+        <div class="container">
+            <h1 class="section-title">Notre Galerie de Fleurs</h1>
+            <p class="section-subtitle">Découvrez notre magnifique collection de fleurs pour toutes les occasions</p>
+            
+            <!-- Filtres -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Toutes</button>
+                <button class="filter-btn" data-filter="roses">Roses</button>
+                <button class="filter-btn" data-filter="tulipes">Tulipes</button>
+                <button class="filter-btn" data-filter="orchidees">Orchidées</button>
+                <button class="filter-btn" data-filter="bouquets">Bouquets</button>
+            </div>
+            
+            <!-- Grille de la galerie -->
+            <div class="gallery-grid">
+                <!-- Roses -->
+                <div class="gallery-item" data-category="roses">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP._y-eevxDyhURIxB29CL7UAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Roses rouges">
+                    <div class="overlay">
+                        <h3>Roses Rouges</h3>
+                        <p>Symboles d'amour éternel</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="roses">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.OheCw2Eyq46dR0-APhhUMgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Roses blanches">
+                    <div class="overlay">
+                        <h3>Roses Blanches</h3>
+                        <p>Pureté et innocence</p>
+                    </div>
+                </div>
+                
+                <!-- Tulipes -->
+                <div class="gallery-item" data-category="tulipes">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.p0Pj-forrbIYPsF7D4Z-ggHaFk?w=671&h=504&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tulipes rouges">
+                    <div class="overlay">
+                        <h3>Tulipes Rouges</h3>
+                        <p>Déclaration d'amour parfaite</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="tulipes">
+                    <img src="https://cdn.pixabay.com/photo/2022/05/03/05/53/flowers-7170937_1280.jpg" alt="Tulipes multicolores">
+                    <div class="overlay">
+                        <h3>Tulipes Multicolores</h3>
+                        <p>Joie et bonheur</p>
+                    </div>
+                </div>
+                
+                <!-- Orchidées -->
+                <div class="gallery-item" data-category="orchidees">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.CULSgo0QYwBrhECMrNVjuwAAAA?w=450&h=450&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Orchidées blanches">
+                    <div class="overlay">
+                        <h3>Orchidées Blanches</h3>
+                        <p>Élégance et raffinement</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="orchidees">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.nJTO1me-xGvnuurUx6rUYwHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Orchidées violettes">
+                    <div class="overlay">
+                        <h3>Orchidées Violettes</h3>
+                        <p>Admiration et respect</p>
+                    </div>
+                </div>
+                
+                <!-- Bouquets -->
+                <div class="gallery-item" data-category="bouquets">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.uqweyhTM98kHVq97Jq9MzwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Bouquet romantique">
+                    <div class="overlay">
+                        <h3>Bouquet Romantique</h3>
+                        <p>Pour déclarer votre flamme</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="bouquets">
+                    <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Bouquet d'anniversaire">
+                    <div class="overlay">
+                        <h3>Bouquet d'Anniversaire</h3>
+                        <p>Célébrez en beauté</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Fleuriste Élégance</h3>
+                    <p>Votre fleuriste de confiance depuis 2010. Nous nous engageons à vous offrir les plus belles fleurs pour toutes vos occasions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens Rapides</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="gallery.html">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Avenue des Fleurs, Paris</p>
+                        <p><i class="fas fa-phone"></i> +33 1 23 45 67 89</p>
+                        <p><i class="fas fa-envelope"></i> contact@fleuriste-elegance.fr</p>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Heures d'Ouverture</h3>
+                    <div class="opening-hours">
+                        <p>Lun - Ven: 9h00 - 19h00</p>
+                        <p>Samedi: 9h00 - 18h00</p>
+                        <p>Dimanche: 10h00 - 16h00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Fleuriste Élégance. Tous droits réservés.</p>
+            </div>
+            <p>realise par la developpeur khadija kistas
+                
+            </p>
+        </div>
+    </footer>
+
+    <script src="fleurs.js"></script>
+</body>
+</html>
